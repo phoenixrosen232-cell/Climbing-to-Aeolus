@@ -1,0 +1,49 @@
+[gd_scene load_steps=8 format=3 uid="uid://c7rhyd6mqnomf"]
+
+[ext_resource type="Texture2D" uid="uid://dkdliw7yvyoa7" path="res://assets2/aoleus/player (5) (1).png" id="1_2oeux"]
+[ext_resource type="Texture2D" uid="uid://u7uierygiyv0" path="res://assets2/aoleus/player (5) (2).png" id="2_yhaau"]
+[ext_resource type="Script" uid="uid://pgsahkgrcyu6" path="res://scripts2/cutscene_trigger.gd" id="3_yhaau"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_v8eyt"]
+atlas = ExtResource("1_2oeux")
+region = Rect2(0, 0, 27, 31)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1r8gn"]
+atlas = ExtResource("2_yhaau")
+region = Rect2(0, 0, 27, 31)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_31j7q"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_v8eyt")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1r8gn")
+}],
+"loop": true,
+"name": &"wd",
+"speed": 10.0
+}]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_yhaau"]
+radius = 1.4820738
+height = 2.9641476
+
+[node name="aoleus" type="CharacterBody2D"]
+position = Vector2(2, 0)
+scale = Vector2(-0.9599998, 1)
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+sprite_frames = SubResource("SpriteFrames_31j7q")
+animation = &"wd"
+autoplay = "wd"
+frame_progress = 0.12247427
+
+[node name="CutsceneTrigger" type="Area2D" parent="."]
+script = ExtResource("3_yhaau")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CutsceneTrigger"]
+position = Vector2(-1.0416669, 0)
+scale = Vector2(-5.0770082, -8.771493)
+shape = SubResource("CapsuleShape2D_yhaau")

@@ -1,0 +1,14 @@
+Label
+TextEdit
+AudioStreamPlayer2D      - Matches the "sound" keyword.
+AudioListener2D      - Matches the "sound" keyword.
+Area2D
+AnimatedSprite2D
+CollisionShape2D
+CharacterBody2D
+Camera2D
+AnimationPlayer
+Sprite2D
+AnimatableBody2D
+StaticBody2D
+TileMap

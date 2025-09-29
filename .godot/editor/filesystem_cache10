@@ -1,0 +1,60 @@
+63f7b34db8d8cdea90c76aacccf841ec
+::res://::1759166288
+default_bus_layout.tres::AudioBusLayout::5921696065340870793::1759012432::0::1::::<><><>0<>0<><>::
+export_presets.cfg::TextFile::-1::1759041207::0::1::::<><><>0<>0<><>::
+icon.svg::CompressedTexture2D::1416026031887588839::1758995781::1758995791::1::::<><><>0<>0<>73003fc6b41fc26839727bf95b786288<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex::
+new_script.gd::GDScript::3895609183981794260::1759031637::0::1::::<>CharacterBody2D<><>0<>0<><>::
+::res://assets2/::1759008421
+::res://assets2/aoleus/::1759039532
+player (5) (1).png::CompressedTexture2D::7868027000060393832::1759008436::1759039532::1::::<><><>0<>0<>6c3a9412a88a19e430896852c7b19c1e<>res://.godot/imported/player (5) (1).png-3edc44d0d71b57ec67a075ecae1baa3f.ctex::
+player (5) (2).png::CompressedTexture2D::1471065824551015715::1759008440::1759039532::1::::<><><>0<>0<>0bc9d78cb81b35c5f5ce31243dd9e713<>res://.godot/imported/player (5) (2).png-c4354ae20c642f0fef62dc1f4b87b54d.ctex::
+::res://assets2/clouds/::1759039532
+cloud#1.png::CompressedTexture2D::3811086345627043456::1758996984::1759039532::1::::<><><>0<>0<>c5e86149ec77ccd93abf5b292bcb1909<>res://.godot/imported/cloud#1.png-1088e858cb07576cf385f08045d96365.ctex::
+cloud#2.png::CompressedTexture2D::7761644207265841184::1758996984::1759039532::1::::<><><>0<>0<>84ac8a2a0bc3d01ef573aae60f5d9e74<>res://.godot/imported/cloud#2.png-4b5d0610e83d5d1ac078291dffcc69c1.ctex::
+cloud#3.png::CompressedTexture2D::4352470022782213149::1758996984::1759039532::1::::<><><>0<>0<>5860a30ad6eee62e2d07d639c19c0012<>res://.godot/imported/cloud#3.png-79f1d1c7599f69a5234f67ae29041120.ctex::
+::res://assets2/fonts/::1759039532
+PixelOperator8-Bold.ttf::FontFile::5894776627884674453::1709828950::1759039532::1::::<><><>0<>0<>3a7be9be852359584847d7fca3a32abc<>res://.godot/imported/PixelOperator8-Bold.ttf-30784988da1ce3ba6e8b77c7971672d4.fontdata::
+PixelOperator8.ttf::FontFile::3416146684953486453::1709828950::1759039532::1::::<><><>0<>0<>fe31a7e1a2438d90387278c28b30d9bb<>res://.godot/imported/PixelOperator8.ttf-8d7838d19e2a7b0277ad8718dcf8598b.fontdata::
+::res://assets2/music/::1759039532
+time_for_adventure.mp3::AudioStreamMP3::3834559703717251521::1710405512::1759039532::1::::<><><>0<>0<>1114dca9bdc318ab13963c683a7744d8<>res://.godot/imported/time_for_adventure.mp3-7cc1b2b3d8768895055761f193c4bf34.mp3str::
+::res://assets2/oddy/::1758996919
+::res://assets2/oddy/odysseus/::1758996919
+::res://assets2/oddy/odysseus/idle/::1759039532
+player (1).png::CompressedTexture2D::104393935415299304::1758996919::1759039532::1::::<><><>0<>0<>026eb1da981149c66dd594b29ce8d5b8<>res://.godot/imported/player (1).png-2a7d32fbea5b6acc948b3c88f91446a3.ctex::
+player (3).png::CompressedTexture2D::3731758420559763436::1758996919::1759039532::1::::<><><>0<>0<>305ce801771b308528f10657efa35860<>res://.godot/imported/player (3).png-efde9c8ddbaa1c9bc27364d25dc324c6.ctex::
+player (4).png::CompressedTexture2D::7967174943767578542::1758996919::1759039532::1::::<><><>0<>0<>af30e3747460d299edf4c665dba3ac4e<>res://.godot/imported/player (4).png-698183eb7246291b9130fbfc6b21d53b.ctex::
+::res://assets2/oddy/odysseus/run/::1759039532
+player (1).png::CompressedTexture2D::5916772354242650082::1758996919::1759039532::1::::<><><>0<>0<>8b815665d12ceae95b864975d764a87e<>res://.godot/imported/player (1).png-f0159d978de13d00418b7a24982fca4d.ctex::
+player (3).png::CompressedTexture2D::7159662593510889332::1758996919::1759039532::1::::<><><>0<>0<>6ebb4065d9bf910aa760bfc525e1ac95<>res://.godot/imported/player (3).png-84c195d31be802b2c003c24ec3c3f808.ctex::
+player (4).png::CompressedTexture2D::5502805957039553951::1758996919::1759039532::1::::<><><>0<>0<>b97fc8932de7e172e7d4afde507d012f<>res://.godot/imported/player (4).png-6c257957dcc3ff4c7267d232e037ea2c.ctex::
+player (5).png::CompressedTexture2D::3350955601418974925::1758996919::1759039532::1::::<><><>0<>0<>151eb479ab68b7bcfdf97f3e81e7338f<>res://.godot/imported/player (5).png-baeb5eb58c1b29d5dd1efb29eb072830.ctex::
+player (6).png::CompressedTexture2D::6942528017533927934::1758996919::1759039532::1::::<><><>0<>0<>72917c80a9c2fbb7865513954f0b5f45<>res://.godot/imported/player (6).png-d51db5d44c9066d031494e7d54f0511a.ctex::
+player (7).png::CompressedTexture2D::8690831012049241976::1758996919::1759039532::1::::<><><>0<>0<>07d00e071da1bef4827329ee1f200d87<>res://.godot/imported/player (7).png-7c272374510f0078dae9bffd248b2e9c.ctex::
+::res://assets2/sounds/::1759039532
+action_jump.mp3::AudioStreamMP3::2826505056219295202::1759010924::1759039532::1::::<><><>0<>0<>f3c2660b77e04c100a2dd15af149a457<>res://.godot/imported/action_jump.mp3-eefd2e33f6f52f061f4ca3c688da906a.mp3str::
+coin.wav::AudioStreamWAV::6590488200439798284::1710341290::1759039532::1::::<><><>0<>0<>7bfb3db2a1f892a834355ff38d9ccb01<>res://.godot/imported/coin.wav-c356d612afe1afa792c63983a25a50c8.sample::
+dramatic-serious-intense-music-387522.mp3::AudioStreamMP3::2866704312399731534::1759012226::1759039532::1::::<><><>0<>0<>bc397dc9283a34a48fcf9346c1dd31a5<>res://.godot/imported/dramatic-serious-intense-music-387522.mp3-dc79cbde93a7e5dedd3013236047bccc.mp3str::
+explosion.wav::AudioStreamWAV::2526963839498157509::1710341262::1759039532::1::::<><><>0<>0<>a0425f7ea11fb529cedd31cbbab7cc28<>res://.godot/imported/explosion.wav-98c9e7bd365ef3f1a9fde659a8809f7a.sample::
+hurt.wav::AudioStreamWAV::3468658708497579026::1710341050::1759039532::1::::<><><>0<>0<>67cef5c7313cec9ea05c4ffd3579d96d<>res://.godot/imported/hurt.wav-7478f2b505136a08d29a93aa3afd8c4f.sample::
+jump.wav::AudioStreamWAV::9184220081073510212::1710341186::1759039532::1::::<><><>0<>0<>ada0b7b8940e6ffe317db934040dccfd<>res://.godot/imported/jump.wav-d46f6b7ef316cf7386940cdb2db18322.sample::
+power_up.wav::AudioStreamWAV::4756306147259635130::1710341380::1759039532::1::::<><><>0<>0<>effda90e3a86667eb9d5746626c51f50<>res://.godot/imported/power_up.wav-3c0504b6f181dad34d6d0940f5cbce6a.sample::
+tap.wav::AudioStreamWAV::4921226581314754836::1710341064::1759039532::1::::<><><>0<>0<>a551434521cb6d305557852778746fb2<>res://.godot/imported/tap.wav-8018842867022bd89d0f43f2b262f465.sample::
+thudfx.mp3::AudioStreamMP3::2350554901017068043::1759010920::1759039532::1::::<><><>0<>0<>a5c662e0e6f10646f19c353ebd4b0f85<>res://.godot/imported/thudfx.mp3-ad2b4f9fbfa44a582a55997688ee3bcc.mp3str::
+thudfx_Rx9UKy13.mp3::AudioStreamMP3::8689618150310426435::1759011887::1759039532::1::::<><><>0<>0<>d939563829a65f5e0ecb3ad493ec16d9<>res://.godot/imported/thudfx_Rx9UKy13.mp3-34973ef7d08746c25e2d4f82d4806f4e.mp3str::
+::res://assets2/sprites/::1759039532
+coin.png::CompressedTexture2D::9119834148051360420::1709899310::1759039532::1::::<><><>0<>0<>212e634284f5a23954752d7ceddb10cc<>res://.godot/imported/coin.png-98b0c3deae81f80883500ec5a58afb0d.ctex::
+fruit.png::CompressedTexture2D::7119015230115694431::1709904722::1759039532::1::::<><><>0<>0<>8d3b536d25d177e84dc54e45f6bd916f<>res://.godot/imported/fruit.png-2dc9fb9c1e04131822ef37ee01677188.ctex::
+knight.png::CompressedTexture2D::6844633835265230822::1709902820::1759039532::1::::<><><>0<>0<>54ae4bf3afeba9b4a65772b64a6b8691<>res://.godot/imported/knight.png-46eafcf20feb2b8cd81a17d8010472f0.ctex::
+platforms.png::CompressedTexture2D::4649281414846467796::1709904818::1759039532::1::::<><><>0<>0<>a43a146163affd7b5c8e8f7bfa0d911c<>res://.godot/imported/platforms.png-46f97e8cdb33ef88a7a008585bd94a26.ctex::
+slime_green.png::CompressedTexture2D::3198047506165536239::1709900416::1759039532::1::::<><><>0<>0<>477a79c23d1f937e76bfbbfa47cb3d85<>res://.godot/imported/slime_green.png-f56b47bf8c944429e733273b0c89ae56.ctex::
+slime_purple.png::CompressedTexture2D::8148712858708031744::1709900840::1759039532::1::::<><><>0<>0<>bcf3c6fd7b00b065c1462840aff1716b<>res://.godot/imported/slime_purple.png-496a9ed7941ffefbf0e0d716526c3aa4.ctex::
+world_tileset.png::CompressedTexture2D::6384845531002870250::1709905336::1759039532::1::::<><><>0<>0<>e267010c7361232c8caeef27809714bd<>res://.godot/imported/world_tileset.png-c022ceff69fe7f92d18b49cfb92c0130.ctex::
+::res://scene2/::1759059311
+aoleus.tscn::PackedScene::7054446869651458685::1759039552::0::1::::<><><>0<>0<><>::uid://dkdliw7yvyoa7::::res://assets2/aoleus/player (5) (1).png<>uid://u7uierygiyv0::::res://assets2/aoleus/player (5) (2).png<>uid://pgsahkgrcyu6::::res://scripts2/cutscene_trigger.gd
+game.tscn::PackedScene::6727553862789485227::1759059311::0::1::::<><><>0<>0<><>::uid://c6nw7kykgqq30::::res://scene2/player.tscn<>uid://cw74qc4cpj82y::::res://assets2/sprites/world_tileset.png<>uid://bvm5i1d7l1p31::::res://scene2/p_latform.tscn<>uid://bukebg2wnyjvc::::res://assets2/clouds/cloud#1.png<>uid://dit2e75pbp5b5::::res://assets2/clouds/cloud#2.png<>uid://b3amsspjosnxl::::res://assets2/clouds/cloud#3.png<>uid://c7rhyd6mqnomf::::res://scene2/aoleus.tscn<>uid://bg3wg3t0oucg1::::res://assets2/sounds/dramatic-serious-intense-music-387522.mp3<>uid://ba5u1sswtax80::::res://scene2/words.tscn
+player.tscn::PackedScene::6976925912985630001::1759039552::0::1::::<><><>0<>0<><>::uid://0iynu13v45sp::::res://scripts2/player.gd<>uid://cqkem16cq3mgg::::res://assets2/oddy/odysseus/run/player (1).png<>uid://daaguj8t8u4ui::::res://assets2/oddy/odysseus/run/player (3).png<>uid://cknun7eidggqh::::res://assets2/oddy/odysseus/run/player (4).png<>uid://bn0h0qbta733f::::res://assets2/oddy/odysseus/run/player (5).png<>uid://dv25ym43rmtlg::::res://assets2/oddy/odysseus/run/player (7).png<>uid://bgjgei4rpq8ao::::res://assets2/sounds/action_jump.mp3<>uid://dv2k0haw03ctf::::res://assets2/sounds/thudfx_Rx9UKy13.mp3
+p_latform.tscn::PackedScene::3886996100985921998::1759039531::0::1::::<><><>0<>0<><>::uid://b7ie8rnmg7mhw::::res://assets2/sprites/platforms.png
+words.tscn::PackedScene::2449613761063530439::1759040312::0::1::::<><><>0<>0<><>::
+::res://scripts2/::1759011610
+cutscene_trigger.gd::GDScript::1066312210371573255::1759011527::0::1::::<>Area2D<><>0<>0<><>::
+player.gd::GDScript::1772717628063794339::1759011610::0::1::::<>CharacterBody2D<><>0<>0<><>::
